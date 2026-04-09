@@ -1,0 +1,34 @@
+{
+  "name": "@misterpea/trade-strategy-runner-server",
+  "version": "0.1.0",
+  "description": "Local server and execution host for running JavaScript and Python trade strategies.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "exports": {
+    ".": {
+      "import": "./src/index.js",
+      "types": "./src/index.d.ts"
+    }
+  },
+  "keywords": [
+    "trading",
+    "strategy",
+    "runner",
+    "server",
+    "backtesting",
+    "papertrading"
+  ],
+  "sideEffects": false,
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
